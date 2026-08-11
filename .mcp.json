@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "devenv": {
+      "command": "sh",
+      "args": ["-c", "cd ${WORKTREE} && exec devenv mcp"]
+    }
+  }
+}
