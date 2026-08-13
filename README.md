@@ -1,4 +1,4 @@
-# remoter-test testbed
+# remoter-test
 
 A deliberately tiny Python project used as the validation target for
 remoter-agent ticket execution (PoC-6/7): tickets like
